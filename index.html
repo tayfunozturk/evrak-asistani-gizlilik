@@ -31,6 +31,7 @@ bilgilerini işler.</p>
 <li>Taradığın veya eklediğin fotoğraf ve PDF'ler</li>
 <li>Başvuru adı, yazdıysan ad soyad ve belge listelerin</li>
 <li>Cüzdandaki belgeler ve girdiğin bitiş tarihleri</li>
+<li>Yazdıysan randevu günü, saati ve yeri</li>
 <li>Dilekçelerin içeriği: kurum, konu, metin, ad, adres</li>
 </ul>
 <p>Bunlar uygulamanın kendi alanında durur. Android'in yedeklemesine ve yeni telefona aktarmaya dahil edilmez. Uygulama
@@ -43,8 +44,12 @@ PDF'lerin içindeki gizli bilgiler (örneğin yazar adı) ise kalabilir.</p>
 <li><strong>Paylaştıkların:</strong> "Paylaş" ile gönderdiğin dosya, seçtiğin uygulamaya gider ve onun kurallarına tabi olur.</li>
 <li><strong>Kaydettiklerin:</strong> "Telefona kaydet" dosyayı İndirilenler klasörüne koyar. Bu dosyaları başka uygulamalar
   görebilir, yedekleme uygulamaların buluta kopyalayabilir.</li>
+<li><strong>Yazdırdıkların:</strong> "Yazdır" dosyayı Android'in yazdırma ekranına verir. Dosya seçtiğin yazıcıya ve onun telefondaki
+  hizmetine gider. Bazı yazıcı hizmetleri belgeyi internet üzerinden iletir.</li>
 <li><strong>Yedeğin:</strong> Yalnızca "Yedek al"a basarsan, seçtiğin yere parolanla şifrelenmiş bir dosya yazılır. Bulut klasörü seçersen
   dosya o hizmete gider. Parola saklanmaz ve geliştirici yedeği açamaz.</li>
+<li><strong>Takvime eklediklerin:</strong> "Takvime ekle" başvurunun adını, randevunu ve götürülecek belgelerin adlarını takvim uygulamana
+  verir. Takvimin internete eşitleniyorsa bu bilgiler oraya da gider.</li>
 <li><strong>Kopyaladığın yazılar:</strong> Belgeden okunan yazıyı kopyalarsan yapıştırdığın uygulama onu görür.</li>
 <li><strong>Kaynak bağlantıları:</strong> Bir kaynağa dokunursan tarayıcın o siteyi açar.</li>
 </ul>
@@ -53,8 +58,12 @@ PDF'lerin içindeki gizli bilgiler (örneğin yazar adı) ise kalabilir.</p>
 kullanım ölçümü için cihaz modeli, Android sürümü, uygulama adı ve sürümü, cihaz veya kurulum kimliği, performans,
 girdi ve çıktı boyutu, olay türü ve hata kodu gibi teknik bilgiler toplar:
 <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
-<p>"Yazıları oku" özelliği Google'ın ML Kit kitaplığını telefonda çalıştırır, belge Google'a gönderilmez. Kitaplık yukarıdakine
+<p>"Yazıları oku" özelliği ve belgedeki son geçerlilik gününü bulma Google'ın ML Kit kitaplığını telefonda çalıştırır, belge
+Google'a gönderilmez. Kitaplık yukarıdakine
 benzer teknik bilgiler toplayabilir.</p>
+<p>Vesikalık fotoğraf eklersen kırpma çerçevesini yerleştirmek ve poz ile fon hakkında uyarmak için yüzün fotoğraftaki yeri
+bulunur. Bu da aynı kitaplıkla telefonda yapılır. Kim olduğun tanınmaz, yüzünden bir kimlik bilgisi çıkarılmaz, bulunan yer
+kaydedilmez ve fotoğraf Google'a gönderilmez.</p>
 <p>Tarayıcı açılamazsa telefonunun kamera uygulaması kullanılır.</p>
 <h2>Plus satın alma</h2>
 <p>Ödemeyi Google Play alır, kart ve fatura bilgilerin uygulamaya gelmez. Uygulama Google Play'den yalnızca hangi planın ne
@@ -80,8 +89,8 @@ geliştiricide olmadığı için onlar için silme isteği göndermene gerek yok
 <h2>İzinler</h2>
 <ul>
 <li><strong>Parmak izi ve ekran kilidi:</strong> Yalnızca uygulama kilidini açarsan kullanılır.</li>
-<li><strong>Bildirim:</strong> Yalnızca belge süresi bildirimini açarsan istenir. Uygulama kilidi açıksa bildirimde belge adı yazmaz.</li>
-<li><strong>Arka planda çalışma:</strong> Süreleri günde bir kez denetlemek için kullanılır.</li>
+<li><strong>Bildirim:</strong> Yalnızca hatırlatma bildirimlerini açarsan istenir. Uygulama kilidi açıksa bildirimde belge veya başvuru adı yazmaz.</li>
+<li><strong>Arka planda çalışma:</strong> Belge sürelerini ve randevuları günde bir kez denetlemek için kullanılır.</li>
 <li><strong>İnternet ve ağ durumu:</strong> Google'ın tarayıcı, ödeme ve hata raporu kitaplıkları kullanır.</li>
 <li><strong>Google Play ödemesi:</strong> Plus satın alabilmen için kullanılır.</li>
 </ul>
