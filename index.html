@@ -23,8 +23,7 @@ li { margin: .35rem 0; }
 <p>Uygulamanın en önemli özelliği gizliliktir. Eklediğin belgeler ve yazdığın kişisel bilgiler telefonunda kalır. Geliştirici
 bunları göremez, kullanmaz, üçüncü kişilerle paylaşmaz ve satmaz. Belgelerinin gönderileceği bir sunucu yoktur. Uygulamada
 hesap ve reklam yoktur. Bir belge ancak sen paylaşır veya dışarı kaydedersen uygulamadan çıkar.</p>
-<p>Hata raporu kapalı gelir. Açarsan uygulama çöktüğünde geliştiriciye teknik bir rapor gider, içinde belgelerin ve
-yazdıkların olmaz. Google'ın tarama ve ödeme hizmetleri de aşağıda anlatılan teknik bilgileri ve satın alma
+<p>Hata raporu kapalı gelir ve sen izin vermeden gönderilmez. İçinde belgelerin ve yazdıkların olmaz. Google'ın tarama ve ödeme hizmetleri de aşağıda anlatılan teknik bilgileri ve satın alma
 bilgilerini işler.</p>
 <h2>Telefonunda saklananlar</h2>
 <ul>
@@ -72,11 +71,14 @@ numarası, tarih, tutar, ülke gibi) kendi yönetim ekranında gösterir:
 <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <p>Ücretsiz sürümün kullanım sayısı da yalnızca telefonunda tutulur.</p>
 <h2>Hata raporları</h2>
-<p>Bu özellik kapalı gelir ve sen açmadan hiçbir rapor gönderilmez. İlk açılıştaki tanıtımdan,
+<p>Bu özellik kapalı gelir ve sen izin vermeden hiçbir rapor gönderilmez. İlk açılıştaki tanıtımdan,
 uygulamanın arada sorduğu izin penceresinden veya Ayarlar &gt; Gizlilik altındaki "Hata raporu gönder" anahtarından açabilir,
 istediğin zaman aynı anahtardan kapatabilirsin. Açıkken uygulama beklenmedik şekilde
 kapanır veya donarsa bir hata raporu hazırlanır ve otomatik olarak gönderilir. Amaç, hataları bulup düzeltmektir. Kapattığında yeni rapor ve oturum bilgisi gönderilmez,
 telefonunda gönderilmeyi bekleyen raporlar silinir. Daha önce gönderilmiş olanlar aşağıdaki süre sonunda silinir.</p>
+<p>Açmadıysan uygulama çöktüğünde veya donduğunda rapor telefonunda bekler. Sonraki açılışta göndermek isteyip istemediğin
+sorulur. "Gönder" dersen yalnızca bekleyen rapor gider, "Gönderme" dersen silinir. "Bir daha sorma" dersen sonraki raporlar da
+sorulmadan silinir.</p>
 <p>Raporlar Google'ın Firebase Crashlytics hizmetiyle toplanır. Raporda şunlar bulunur: hatanın türü ve koddaki yeri,
 telefon modeli, Android ve uygulama sürümü, boş bellek ve depolama gibi o andaki teknik durum, rastgele üretilen kurulum
 kimlikleri. Rapor açıkken hata olmasa da uygulamanın açılış zamanı ve bağlantı türü gibi oturum bilgileri de gider. Belge,
