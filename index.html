@@ -23,7 +23,7 @@ li { margin: .35rem 0; }
 <p>Uygulamanın en önemli özelliği gizliliktir. Eklediğin belgeler ve yazdığın kişisel bilgiler telefonunda kalır. Geliştirici
 bunları göremez, kullanmaz, üçüncü kişilerle paylaşmaz ve satmaz. Belgelerinin gönderileceği bir sunucu yoktur. Uygulamada
 hesap ve reklam yoktur. Bir belge ancak sen paylaşır veya dışarı kaydedersen uygulamadan çıkar.</p>
-<p>Hata raporu kapalı gelir ve sen izin vermeden gönderilmez. İçinde belgelerin ve yazdıkların olmaz. Google'ın tarama ve ödeme hizmetleri de aşağıda anlatılan teknik bilgileri ve satın alma
+<p>Hata raporu kapalı gelir ve sen izin vermeden gönderilmez. İçinde belgelerin ve yazdıkların olmaz. Google'ın tarama, ödeme ve güncelleme hizmetleri de aşağıda anlatılan teknik bilgileri ve satın alma
 bilgilerini işler.</p>
 <h2>Telefonunda saklananlar</h2>
 <ul>
@@ -70,6 +70,12 @@ zaman alındığını ve yenilenip yenilenmeyeceğini öğrenir, bunu telefonda 
 numarası, tarih, tutar, ülke gibi) kendi yönetim ekranında gösterir:
 <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 <p>Ücretsiz sürümün kullanım sayısı da yalnızca telefonunda tutulur.</p>
+<h2>Yeni sürüm kontrolü</h2>
+<p>Uygulama açıldığında telefonundaki Google Play'e yeni bir sürüm olup olmadığını sorar. Güncellemeyi yalnızca sen başlatırsan
+Google Play indirip kurar. Google'ın açıklamasına göre bunun için cihaz bilgisi, uygulama sürümü ve kurulu modüllerin listesi
+gibi teknik bilgiler şifreli olarak işlenir, üçüncü kişilere aktarılmaz ve belirli bir süre sonra silinir:
+<a href="https://developer.android.com/guide/playcore/in-app-updates">https://developer.android.com/guide/playcore/in-app-updates</a></p>
+<p>Belgelerin ve yazdıkların bu kontrolde gönderilmez. Geliştirici kimin hangi sürümü kullandığını bu yolla öğrenmez.</p>
 <h2>Hata raporları</h2>
 <p>Bu özellik kapalı gelir ve sen izin vermeden hiçbir rapor gönderilmez. İlk açılıştaki tanıtımdan,
 uygulamanın arada sorduğu izin penceresinden veya Ayarlar &gt; Gizlilik altındaki "Hata raporu gönder" anahtarından açabilir,
@@ -94,7 +100,8 @@ geliştiricide olmadığı için onlar için silme isteği göndermene gerek yok
 <li><strong>Parmak izi ve ekran kilidi:</strong> Yalnızca uygulama kilidini açarsan kullanılır.</li>
 <li><strong>Bildirim:</strong> Yalnızca hatırlatma bildirimlerini açarsan istenir. Uygulama kilidi açıksa bildirimde belge veya başvuru adı yazmaz.</li>
 <li><strong>Arka planda çalışma:</strong> Belge sürelerini ve randevuları günde bir kez denetlemek için kullanılır.</li>
-<li><strong>İnternet ve ağ durumu:</strong> Google'ın tarayıcı, ödeme ve hata raporu kitaplıkları kullanır.</li>
+<li><strong>İnternet ve ağ durumu:</strong> Google'ın tarayıcı, ödeme, güncelleme ve hata raporu kitaplıkları kullanır. Uygulama,
+  zorunlu bir güncelleme istemeden önce bağlantı olup olmadığına bakar.</li>
 <li><strong>Google Play ödemesi:</strong> Plus satın alabilmen için kullanılır.</li>
 </ul>
 <p>Uygulama konum, rehber veya tüm dosyalarına erişim istemez. Yalnızca seçtiğin dosyaları açar.</p>
